@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro </title>
+
+    <!-- Service Worker -->
+    <script src="sw.js"></script>
+    <link rel="manifest" href="manifest.json">
+
+    <script type="module" src="js.js"></script>
+    <!-- FireBase -->
+    <script type="module" defer>
+    </script>
+
+</head>
+
+<body>
+    <div class="Fundo">
+        <div class="Forms">
+
+            <h1>Cadastro</h1>
+            <form id="cadastroForm">
+                <label>Email: <br>
+                    <input type="email" name="email" id="email">
+                </label> <br><br>
+
+                <label>Senha: <br>
+                    <input type="password" name="senha" id="senha">
+                </label> <br><br>
+
+                <label>
+                    <input type="submit" value="Enviar" id="Enviar">
+                </label>
+            </form>
+
+        </div>
+    </div>
+
+</body>
+
+</html>
